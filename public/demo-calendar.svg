@@ -1,0 +1,55 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#f3f4f6"/>
+  <rect x="100" y="100" width="600" height="400" rx="8" fill="white" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Calendar Header -->
+  <rect x="100" y="100" width="600" height="60" rx="8" fill="#2563eb"/>
+  <text x="130" y="140" fill="white" font-family="Arial" font-size="24" font-weight="bold">Calendar Demo</text>
+  
+  <!-- Calendar Grid -->
+  <g transform="translate(120, 180)">
+    <!-- Days of Week -->
+    <text x="0" y="30" fill="#4b5563" font-family="Arial" font-size="14">Sun</text>
+    <text x="80" y="30" fill="#4b5563" font-family="Arial" font-size="14">Mon</text>
+    <text x="160" y="30" fill="#4b5563" font-family="Arial" font-size="14">Tue</text>
+    <text x="240" y="30" fill="#4b5563" font-family="Arial" font-size="14">Wed</text>
+    <text x="320" y="30" fill="#4b5563" font-family="Arial" font-size="14">Thu</text>
+    <text x="400" y="30" fill="#4b5563" font-family="Arial" font-size="14">Fri</text>
+    <text x="480" y="30" fill="#4b5563" font-family="Arial" font-size="14">Sat</text>
+    
+    <!-- Calendar Days -->
+    <g transform="translate(0, 60)">
+      <!-- Week 1 -->
+      <rect x="0" y="0" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="80" y="0" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="160" y="0" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="240" y="0" width="60" height="60" rx="4" fill="#2563eb" opacity="0.1"/>
+      <rect x="320" y="0" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="400" y="0" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="480" y="0" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      
+      <!-- Week 2 -->
+      <rect x="0" y="80" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="80" y="80" width="60" height="60" rx="4" fill="#2563eb"/>
+      <rect x="160" y="80" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="240" y="80" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="320" y="80" width="60" height="60" rx="4" fill="#2563eb" opacity="0.1"/>
+      <rect x="400" y="80" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="480" y="80" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      
+      <!-- Week 3 -->
+      <rect x="0" y="160" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="80" y="160" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="160" y="160" width="60" height="60" rx="4" fill="#2563eb" opacity="0.1"/>
+      <rect x="240" y="160" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="320" y="160" width="60" height="60" rx="4" fill="#f3f4f6"/>
+      <rect x="400" y="160" width="60" height="60" rx="4" fill="#2563eb"/>
+      <rect x="480" y="160" width="60" height="60" rx="4" fill="#f3f4f6"/>
+    </g>
+  </g>
+  
+  <!-- Event Indicators -->
+  <rect x="160" y="260" width="40" height="8" rx="4" fill="#2563eb" opacity="0.8"/>
+  <rect x="480" y="340" width="40" height="8" rx="4" fill="#2563eb" opacity="0.8"/>
+  <rect x="320" y="420" width="40" height="8" rx="4" fill="#2563eb" opacity="0.8"/>
+</svg>
