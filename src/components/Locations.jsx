@@ -1,91 +1,65 @@
-import { MapPinIcon, BuildingOfficeIcon } from '@heroicons/react/24/outline';
-
-const headOffices = [
-  {
-    name: 'Near D.Y. Patil College',
-    location: 'Pimpri, Pune',
-    description: 'Our primary head office is conveniently located near D.Y. Patil College, serving as the heart of our operations.',
-    icon: BuildingOfficeIcon,
-  },
-  {
-    name: 'Beside Fire Brigade Station',
-    location: 'Pimpri, Pune',
-    description: 'Our second head office strengthens our presence in this bustling industrial hub.',
-    icon: BuildingOfficeIcon,
-  },
-];
-
-const branchOffices = [
-  {
-    name: 'Navi Mumbai Branch',
-    description: 'Bringing our services closer to the financial capital, ensuring businesses can benefit from our expertise.',
-    icon: MapPinIcon,
-  },
-  {
-    name: 'Nagpur Branch',
-    description: 'Established to cater to industries in this important city, offering specialized calibration services.',
-    icon: MapPinIcon,
-  },
-  {
-    name: 'Bhopal Branch',
-    description: 'Serving clients in central India with comprehensive calibration and healthcare solutions.',
-    icon: MapPinIcon,
-  },
-];
-
 export default function Locations() {
   return (
-    <div id="locations" className="bg-gray-50 py-24 sm:py-32">
+    <div id="locations" className="bg-gray-50 dark:bg-slate-800 py-24 sm:py-32">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="mx-auto max-w-2xl lg:text-center">
-          <h2 className="text-base font-semibold leading-7 text-primary">Our Offices</h2>
-          <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-            Establishing a Nationwide Presence
+          <h2 className="text-base font-semibold leading-7 text-primary dark:text-blue-400">Service Locations</h2>
+          <p className="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-4xl">
+            Serving Healthcare and Industrial Facilities Nationwide
           </p>
-          <p className="mt-6 text-lg leading-8 text-gray-600">
-            We have strategically positioned our offices to provide convenient access to our services and solutions. With a network of branches across key locations, we are committed to serving our clients efficiently and effectively.
+          <p className="mt-6 text-lg leading-8 text-gray-600 dark:text-slate-300">
+            Our certified technicians provide on-site calibration services across multiple locations, 
+            ensuring your equipment meets the highest standards of precision and compliance.
           </p>
         </div>
-
-        <div className="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-none">
-          <div className="mb-16">
-            <h3 className="text-2xl font-bold tracking-tight text-gray-900 mb-8">Head Offices: Pune, Maharashtra</h3>
-            <dl className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2">
-              {headOffices.map((office) => (
-                <div key={office.name} className="flex flex-col">
-                  <dt className="text-base font-semibold leading-7 text-gray-900">
-                    <div className="mb-6 flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
-                      <office.icon className="h-6 w-6 text-white" aria-hidden="true" />
-                    </div>
-                    {office.name}
-                    <span className="block text-sm font-normal text-gray-600 mt-1">{office.location}</span>
-                  </dt>
-                  <dd className="mt-1 flex flex-auto flex-col text-base leading-7 text-gray-600">
-                    <p className="flex-auto">{office.description}</p>
-                  </dd>
-                </div>
-              ))}
-            </dl>
+        <div className="mx-auto mt-16 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-3">
+          <div className="flex flex-col items-start">
+            <div className="rounded-md bg-primary/10 p-2 ring-1 ring-primary/20">
+              <svg className="h-6 w-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <dt className="mt-4 font-semibold text-gray-900 dark:text-white">Mumbai</dt>
+            <dd className="mt-2 leading-7 text-gray-600 dark:text-slate-300">
+              Primary service center covering Maharashtra and surrounding regions. 
+              Full calibration services for medical and industrial equipment.
+            </dd>
           </div>
-
-          <div>
-            <h3 className="text-2xl font-bold tracking-tight text-gray-900 mb-8">Branch Offices: Extending Reach and Accessibility</h3>
-            <dl className="grid max-w-xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-3">
-              {branchOffices.map((office) => (
-                <div key={office.name} className="flex flex-col">
-                  <dt className="text-base font-semibold leading-7 text-gray-900">
-                    <div className="mb-6 flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
-                      <office.icon className="h-6 w-6 text-white" aria-hidden="true" />
-                    </div>
-                    {office.name}
-                  </dt>
-                  <dd className="mt-1 flex flex-auto flex-col text-base leading-7 text-gray-600">
-                    <p className="flex-auto">{office.description}</p>
-                  </dd>
-                </div>
-              ))}
-            </dl>
+          <div className="flex flex-col items-start">
+            <div className="rounded-md bg-primary/10 dark:bg-blue-400/10 p-2 ring-1 ring-primary/20 dark:ring-blue-400/20">
+              <svg className="h-6 w-6 text-primary dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <dt className="mt-4 font-semibold text-gray-900 dark:text-white">Delhi NCR</dt>
+            <dd className="mt-2 leading-7 text-gray-600 dark:text-slate-300">
+              Northern India operations center. Specialized services for healthcare 
+              facilities and pharmaceutical companies.
+            </dd>
           </div>
+          <div className="flex flex-col items-start">
+            <div className="rounded-md bg-primary/10 dark:bg-blue-400/10 p-2 ring-1 ring-primary/20 dark:ring-blue-400/20">
+              <svg className="h-6 w-6 text-primary dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <dt className="mt-4 font-semibold text-gray-900 dark:text-white">Bangalore</dt>
+            <dd className="mt-2 leading-7 text-gray-600 dark:text-slate-300">
+              Southern India service hub. Advanced calibration services for 
+              technology companies and research institutions.
+            </dd>
+          </div>
+        </div>
+        <div className="mt-16 text-center">
+          <p className="text-lg text-gray-600 dark:text-slate-300">
+            Need service in a different location? 
+            <a href="mailto:autocalsystemsmed@gmail.com" className="font-semibold text-primary dark:text-blue-400 hover:text-primary-dark dark:hover:text-blue-300">
+              Contact us
+            </a> to discuss your requirements.
+          </p>
         </div>
       </div>
     </div>

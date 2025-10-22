@@ -5,8 +5,13 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 3000,
+    open: true,
     host: true,
-    strictPort: true,
-    allowedHosts: 'all'
+    allowedHosts: [
+      'localhost',
+      '.ngrok.io',
+      '.ngrok-free.app',
+      '.ngrok.app'
+    ]
   }
 })
